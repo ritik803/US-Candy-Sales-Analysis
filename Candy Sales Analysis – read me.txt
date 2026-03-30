@@ -1,0 +1,23 @@
+Candy Sales Analysis – Power BI Dashboard Project Project Overview
+
+This project is based on candy sales data collected from Maven Analytics. The main objective is to analyze business performance, sales trends, and product insights using Power BI. The raw dataset has been transformed into a structured and interactive dashboard to support better decision-making.
+
+Tools and Technologies
+
+The project is built using Power BI for data visualization and dashboard creation. DAX is used for creating measures and key performance indicators.
+
+Dashboard Description
+
+The dashboard presents important business metrics such as total revenue, total profit, total units sold, average cost per unit, and gross margin percentage. It also includes visual representations like revenue by factory and units sold by division, which help in understanding category-wise and operational performance.
+
+Multiple report pages have been created to focus on different areas of analysis. Product Analysis highlights the performance of different candy products. Customer Analysis focuses on customer behavior and purchasing patterns. Location Analysis provides insights based on geographical data. Time Analysis shows sales trends over different time periods.
+
+Navigation buttons have been added to switch between pages smoothly, making the dashboard more user-friendly and interactive.
+
+Key Insights
+
+The analysis shows that certain product categories contribute more significantly to overall sales. Some factories generate higher revenue compared to others. Profit margins are not consistent across all products, and time-based trends reveal variations in sales performance.
+
+Conclusion
+
+This project demonstrates the ability to convert raw data into meaningful insights using Power BI. It reflects a structured approach to data analysis and dashboard design, focusing on both visual clarity and business understanding.
